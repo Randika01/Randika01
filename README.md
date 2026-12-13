@@ -183,23 +183,10 @@ class Randika:
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Randika01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C77DFF&icon_color=00C9FF&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Randika01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C77DFF&langs_count=8" alt="Top languages" />
-</p>
+## 📊 GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Randika01&theme=tokyonight&hide_border=true&background=0D1117&ring=C77DFF&fire=E100FF&currStreakLabel=00C9FF" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Randika01&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=C77DFF&line=00C9FF&point=E100FF&area=true" alt="Contribution graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Randika01&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
 </p>
 
 <!-- ===================== FOOTER ===================== -->
